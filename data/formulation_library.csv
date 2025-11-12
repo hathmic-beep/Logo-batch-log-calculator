@@ -1,0 +1,188 @@
+SKU,Component,Per_Unit_Qty,Per_Unit_UoM,Cost_Per_UoM,Cost_UoM
+ALC-FOCUS-PRO,Bacopa Monnieri,300.0,mg,2400,Kg
+ALC-FOCUS-PRO,Ginkgo Biloba,120.0,mg,2500,Kg
+ALC-FOCUS-PRO,Citicoline,250.0,mg,10000,Kg
+ALC-FOCUS-PRO,L-Theanine,200.0,mg,1600,Kg
+ALC-FOCUS-PRO,Piperine,5.0,mg,17800,Kg
+ALC-STRESS-RELIEF,Ashwagandha KSM-66,300.0,mg,1450,Kg
+ALC-STRESS-RELIEF,L-Theanine,200.0,mg,1600,Kg
+ALC-STRESS-RELIEF,Magnesium Glycinate,150.0,mg,750,Kg
+ALC-STRESS-RELIEF,Vitamin B6,10.0,mg,17600,Kg
+ALC-STRESS-RELIEF,Piperine,5.0,mg,17800,Kg
+ALC-SLEEP-EASY,Melatonin,1.0,mg,5500,Kg
+ALC-SLEEP-EASY,Valerian Root Extract,200.0,mg,1600,Kg
+ALC-SLEEP-EASY,Magnesium Bisglycinate,200.0,mg,750,Kg
+ALC-SLEEP-EASY,L-Theanine,200.0,mg,1600,Kg
+ALC-SLEEP-EASY,Glycine,500.0,mg,1500,Kg
+ALC-BASICS-WMN-DUO,Iron (bisglycinate),27.0,mg,190,Kg
+ALC-BASICS-WMN-DUO,Folate (Quatrefolic®),0.4,mg,23500,Kg
+ALC-BASICS-WMN-DUO,Vitamin B12 (methylcobalamin),1.0,mg,15000,Kg
+ALC-BASICS-WMN-DUO,Vitamin D3,0.025,mg,6000,Kg
+ALC-WMN-PCOS,Myo-Inositol,500.0,mg,550,Kg
+ALC-WMN-PCOS,D-Chiro-Inositol,100.0,mg,25000,Kg
+ALC-WMN-PCOS,Chromium Picolinate,0.2,mg,2100,Kg
+ALC-WMN-PCOS,NAC,300.0,mg,1500,Kg
+ALC-WMN-PCOS,Vitamin D3,0.025,mg,6000,Kg
+ALC-WMN-BEAUTY,Collagen Peptides,500.0,mg,2600,Kg
+ALC-WMN-BEAUTY,Hyaluronic Acid,50.0,mg,7800,Kg
+ALC-WMN-BEAUTY,Biotin,5.0,mg,15000,Kg
+ALC-WMN-BEAUTY,Vitamin C,100.0,mg,300,Kg
+ALC-WMN-BEAUTY,Zinc,10.0,mg,350,Kg
+ALC-WMN-PMS,Chasteberry Extract,200.0,mg,2300,Kg
+ALC-WMN-PMS,Magnesium Citrate,200.0,mg,750,Kg
+ALC-WMN-PMS,Vitamin B6,25.0,mg,17600,Kg
+ALC-WMN-PMS,Calcium,200.0,mg,120,Kg
+ALC-WMN-PMS,Ashwagandha,200.0,mg,1450,Kg
+ALC-WMN-PREG,Methylfolate,0.6,mg,23500,Kg
+ALC-WMN-PREG,Iron Bisglycinate,27.0,mg,190,Kg
+ALC-WMN-PREG,DHA (Algal),200.0,mg,2400,Kg
+ALC-WMN-PREG,Iodine,0.15,mg,10000,Kg
+ALC-WMN-PREG,Vitamin D3,0.025,mg,6000,Kg
+ALC-BASICS-HRT-MET,Magnesium Citrate,200.0,mg,750,Kg
+ALC-BASICS-HRT-MET,Omega-3,300.0,mg,2400,Kg
+ALC-BASICS-HRT-MET,CoQ10,100.0,mg,8500,Kg
+ALC-BASICS-HRT-MET,Curcumin Phytosome,100.0,mg,7400,Kg
+ALC-BASICS-HRT-MET,Piperine,5.0,mg,17800,Kg
+ALC-MET-SUGAR,Berberine HCl,500.0,mg,10000,Kg
+ALC-MET-SUGAR,Cinnamon Extract,200.0,mg,2000,Kg
+ALC-MET-SUGAR,Alpha Lipoic Acid,150.0,mg,3800,Kg
+ALC-MET-SUGAR,Chromium Picolinate,0.2,mg,2100,Kg
+ALC-MET-SUGAR,Piperine,5.0,mg,17800,Kg
+ALC-MET-WEIGHT,Green Tea Extract,250.0,mg,3000,Kg
+ALC-MET-WEIGHT,Garcinia Cambogia,500.0,mg,900,Kg
+ALC-MET-WEIGHT,L-Carnitine,500.0,mg,2800,Kg
+ALC-MET-WEIGHT,CLA,250.0,mg,2400,Kg
+ALC-MET-WEIGHT,Piperine,5.0,mg,17800,Kg
+ALC-HRT-OMEGA,Omega-3 (EPA:DHA 3:2),600.0,mg,2400,Kg
+ALC-HRT-OMEGA,Astaxanthin,6.0,mg,13500,Kg
+ALC-HRT-COQ10,CoQ10 (Ubiquinol),100.0,mg,8500,Kg
+ALC-HRT-COQ10,Vitamin E (mixed tocopherols),20.0,mg,3100,Kg
+ALC-HRT-COQ10,Omega-3 carrier,200.0,mg,2400,Kg
+ALC-BASICS-GUT-KIT,Prebiotic Fiber (FOS),500.0,mg,0,Kg
+ALC-BASICS-GUT-KIT,Probiotics Blend,100.0,mg,0,Kg
+ALC-BASICS-GUT-KIT,L-Glutamine,250.0,mg,0,Kg
+ALC-BASICS-GUT-KIT,Zinc Carnosine,75.0,mg,350,Kg
+ALC-GUT-PROBIO,Multi-strain Probiotics,150.0,mg,0,Kg
+ALC-GUT-PROBIO,Prebiotic Inulin,300.0,mg,0,Kg
+ALC-GUT-DETOX,Milk Thistle Extract,250.0,mg,3500,Kg
+ALC-GUT-DETOX,NAC,300.0,mg,1500,Kg
+ALC-GUT-DETOX,Dandelion Root,200.0,mg,2200,Kg
+ALC-GUT-DETOX,Turmeric,200.0,mg,7000,Kg
+ALC-GUT-DETOX,Piperine,5.0,mg,17800,Kg
+ALC-GUT-IBS,Peppermint Oil,180.0,mg,2400,Kg
+ALC-GUT-IBS,Chamomile Extract,200.0,mg,4500,Kg
+ALC-GUT-IBS,Slippery Elm,300.0,mg,2500,Kg
+ALC-GUT-IBS,Probiotics Blend,100.0,mg,2400,Kg
+ALC-IMMUNE-01,Vitamin C,500.0,mg,300,Kg
+ALC-IMMUNE-01,Vitamin D3,0.025,mg,6000,Kg
+ALC-IMMUNE-01,Zinc,10.0,mg,350,Kg
+ALC-IMMUNE-01,Quercetin Phytosome,250.0,mg,8800,Kg
+ALC-IMMUNE-01,Elderberry Extract,300.0,mg,2000,Kg
+ALC-SLEEP-01,L-Theanine,200.0,mg,1600,Kg
+ALC-SLEEP-01,Glycine,500.0,mg,1500,Kg
+ALC-SLEEP-01,GABA,250.0,mg,5000,Kg
+ALC-SLEEP-01,Valerian Root Extract,200.0,mg,1600,Kg
+ALC-SLEEP-01,Melatonin,3.0,mg,5500,Kg
+ALC-JOINT-01,Glucosamine Sulfate,500.0,mg,700,Kg
+ALC-JOINT-01,Chondroitin,300.0,mg,3400,Kg
+ALC-JOINT-01,MSM,500.0,mg,900,Kg
+ALC-JOINT-01,Boswellia Extract,200.0,mg,1600,Kg
+ALC-JOINT-01,Curcumin Phytosome,100.0,mg,7400,Kg
+ALC-HAIRSKIN-01,Biotin,5.0,mg,15000,Kg
+ALC-HAIRSKIN-01,Silica,100.0,mg,1400,Kg
+ALC-HAIRSKIN-01,Collagen,300.0,mg,2600,Kg
+ALC-HAIRSKIN-01,Vitamin C,100.0,mg,300,Kg
+ALC-HAIRSKIN-01,Zinc,10.0,mg,350,Kg
+ALC-MIND-01,Citicoline,250.0,mg,7500,Kg
+ALC-MIND-01,Phosphatidylserine,100.0,mg,42000,Kg
+ALC-MIND-01,Bacopa Monnieri,300.0,mg,4200,Kg
+ALC-MIND-01,Ginkgo Biloba,120.0,mg,2500,Kg
+ALC-MIND-01,Omega-3,200.0,mg,2400,Kg
+ALC-PROSTATE-01,Saw Palmetto,320.0,mg,2800,Kg
+ALC-PROSTATE-01,Beta-Sitosterol,120.0,mg,3000,Kg
+ALC-PROSTATE-01,Lycopene,15.0,mg,10000,Kg
+ALC-PROSTATE-01,Zinc,10.0,mg,350,Kg
+ALC-PROSTATE-01,Pygeum Africanum,100.0,mg,3000,Kg
+ALC-AGELESS-01,NMN,300.0,mg,14000,Kg
+ALC-AGELESS-01,Resveratrol,250.0,mg,14800,Kg
+ALC-AGELESS-01,PQQ,20.0,mg,8800,Kg
+ALC-AGELESS-01,CoQ10,100.0,mg,8500,Kg
+ALC-AGELESS-01,Curcumin + BioPerine,100.0,mg,7400,Kg
+ALC-AGELESS-01,Vitamin D3,0.025,mg,6000,Kg
+ALC-AGELESS-05,Astragalus (TA-65 equiv.),200.0,mg,1500,Kg
+ALC-AGELESS-05,Fisetin,100.0,mg,10000,Kg
+ALC-AGELESS-05,Quercetin,250.0,mg,8800,Kg
+ALC-AGELESS-05,Zinc (Citrate),10.0,mg,350,Kg
+ALC-AGELESS-05,Vitamin C,200.0,mg,300,Kg
+ALC-AGELESS-05,Selenium,0.1,mg,5500,Kg
+ALC-REBOOT-03,CoQ10 (Ubiquinol),100.0,mg,8500,Kg
+ALC-REBOOT-03,Shilajit,250.0,mg,4800,Kg
+ALC-REBOOT-03,Ashwagandha (KSM-66),300.0,mg,1450,Kg
+ALC-REBOOT-03,Rhodiola Rosea,150.0,mg,1800,Kg
+ALC-REBOOT-03,Vitamin B12,0.005,mg,15000,Kg
+ALC-REBOOT-03,Vitamin D3,0.025,mg,6000,Kg
+ALC-REBOOT-02,Berberine HCl,500.0,mg,10000,Kg
+ALC-REBOOT-02,Chromium Picolinate,0.2,mg,2100,Kg
+ALC-REBOOT-02,Myo-Inositol,400.0,mg,550,Kg
+ALC-REBOOT-02,Alpha Lipoic Acid (R-ALA),150.0,mg,3800,Kg
+ALC-REBOOT-02,Zinc Citrate,10.0,mg,350,Kg
+ALC-FLOW-04,L-Theanine,200.0,mg,1600,Kg
+ALC-FLOW-04,Rhodiola Rosea,150.0,mg,1800,Kg
+ALC-FLOW-04,Vitamin B12 (Methylcobalamin),0.5,mg,15000,Kg
+ALC-FLOW-04,Magnesium Glycinate,150.0,mg,750,Kg
+ALC-FLOW-04,Saffron (Affron®),28.0,mg,4000,Kg
+ALC-FLOW-03,Red Clover,250.0,mg,2000,Kg
+ALC-FLOW-03,Calcium (Citrate Malate),300.0,mg,120,Kg
+ALC-FLOW-03,Vitamin K2 (MK-7),0.1,mg,12700,Kg
+ALC-FLOW-03,Magnesium Bisglycinate,200.0,mg,750,Kg
+ALC-FLOW-03,Evening Primrose Oil,200.0,mg,750,Kg
+ALC-FLOW-03,Vitamin E (Natural),0.025,mg,3100,Kg
+ALC-CORE-01,Vitamin D3,0.025,mg,6000,Kg
+ALC-CORE-01,Vitamin B12,0.005,mg,15000,Kg
+ALC-CORE-01,Magnesium Bisglycinate,200.0,mg,750,Kg
+ALC-CORE-01,Zinc Picolinate,10.0,mg,1600,Kg
+ALC-CORE-01,Ascorbic Acid,150.0,mg,300,Kg
+ALC-CORE-01,Ashwagandha,250.0,mg,1450,Kg
+ALC-CORE-01,Piperine,5.0,mg,17800,Kg
+ALC-FLOW-01,Myo-Inositol,500.0,mg,550,Kg
+ALC-FLOW-01,Chasteberry Extract,200.0,mg,2300,Kg
+ALC-FLOW-01,Vitamin B6,10.0,mg,17600,Kg
+ALC-FLOW-01,Magnesium Bisglycinate,150.0,mg,750,Kg
+ALC-FLOW-01,Shatavari Extract,200.0,mg,1500,Kg
+ALC-RESET-01,Magnesium Bisglycinate,200.0,mg,750,Kg
+ALC-RESET-01,L-Theanine,200.0,mg,1600,Kg
+ALC-RESET-01,Ashwagandha (KSM-66®),300.0,mg,1450,Kg
+ALC-RESET-01,Melatonin (slow-release),3.0,mg,5500,Kg
+ALC-RESET-01,Chamomile Extract,100.0,mg,4500,Kg
+ALC-RESET-01,Vitamin B6,10.0,mg,17600,Kg
+ALC-REBOOT-01,Alpha Lipoic Acid (R-ALA),200.0,mg,3800,Kg
+ALC-REBOOT-01,Coenzyme Q10 (Ubiquinone),100.0,mg,10000,Kg
+ALC-REBOOT-01,Magnesium Bisglycinate,100.0,mg,750,Kg
+ALC-REBOOT-01,Acetyl L-Carnitine HCl,500.0,mg,2500,Kg
+ALC-REBOOT-01,Vitamin B1 (Thiamine),10.0,mg,4200,Kg
+ALC-REBOOT-01,BioPerine®,5.0,mg,17800,Kg
+ALC-CORE-02,Vitamin D3,0.05,mg,6000,Kg
+ALC-CORE-02,Zinc Citrate,15.0,mg,400,Kg
+ALC-CORE-02,Magnesium Bisglycinate,250.0,mg,750,Kg
+ALC-CORE-02,Shilajit Extract,250.0,mg,4800,Kg
+ALC-CORE-02,CoQ10 (Ubiquinone),100.0,mg,8500,Kg
+ALC-CORE-02,Vitamin B6,5.0,mg,17600,Kg
+ALC-CORE-02,Piperine,5.0,mg,17800,Kg
+ALC-CROWN,Biotin,10.0,mg,15000,Kg
+ALC-CROWN,Zinc,10.0,mg,350,Kg
+ALC-CROWN,Fo-Ti,200.0,mg,2400,Kg
+ALC-CROWN,Bamboo Extract (Silica),100.0,mg,1400,Kg
+ALC-CROWN,Saw Palmetto,200.0,mg,2800,Kg
+ALC-LUMINA,Glutathione,250.0,mg,5800,Kg
+ALC-LUMINA,Vitamin C,100.0,mg,300,Kg
+ALC-LUMINA,Alpha Lipoic Acid (ALA),150.0,mg,3800,Kg
+ALC-LUMINA,Grape Seed Extract,100.0,mg,1600,Kg
+ALC-BASICS-ENERGY-STK,Vitamin B1 (Thiamine HCl),1.2,mg,4200,Kg
+ALC-BASICS-ENERGY-STK,Vitamin B2 (Riboflavin),1.3,mg,4200,Kg
+ALC-BASICS-ENERGY-STK,Vitamin B3 (Niacinamide),16.0,mg,1300,Kg
+ALC-BASICS-ENERGY-STK,Vitamin B6 (Pyridoxine HCl),2.0,mg,17600,Kg
+ALC-BASICS-ENERGY-STK,Vitamin B12 (Methylcobalamin),0.0025,mg,15000,Kg
+ALC-BASICS-ENERGY-STK,Magnesium (as Magnesium Citrate),25.0,mg,400,Kg
+ALC-BASICS-ENERGY-STK,Coenzyme Q10 (Ubiquinol),30.0,mg,8800,Kg
+ALC-BASICS-ENERGY-STK,Rhodiola rosea Extract (3% Rosavins),75.0,mg,1800,Kg
+ALC-BASICS-ENERGY-STK,Piperine (Black Pepper Extract 95%),5.0,mg,17800,Kg
